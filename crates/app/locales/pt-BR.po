@@ -14008,314 +14008,314 @@ msgstr "{pack}: {name} não está em uma {way}"
 
 #: crates/packs/src/checks.rs
 msgid "{pack}: {name} not within {m} m of a {other}"
-msgstr ""
+msgstr "{pack}: {name} não está a até {m} m de um(a) {other}"
 
 #: crates/packs/src/checks.rs
 msgid "{pack}: {name} outside any {area}"
-msgstr ""
+msgstr "{pack}: {name} está fora de qualquer {area}"
 
 #: crates/packs/src/checks.rs
 msgid "{pack}: {said}"
-msgstr ""
+msgstr "{pack}: {said}"
 
 #: crates/app/src/tips.rs
 msgid "{palette} opens the command palette, with every command, preset and tag by name. Type a place to go there."
-msgstr ""
+msgstr "{palette} abre a paleta de comandos, com todos os comandos, predefinições e etiquetas por nome. Digite um lugar para ir até ele."
 
 #: crates/app/src/main.rs crates/app/src/start_ui.rs
 msgid "{path} isn't there any more"
-msgstr ""
+msgstr "{path} não está mais lá"
 
 #: crates/mod-ontology/src/lib.rs
 msgid "{profile}: {level}"
-msgstr ""
+msgstr "{profile}: {level}"
 
 #: crates/app/src/analysis_ui.rs
 msgid "{rate} % have an error or warning"
-msgstr ""
+msgstr "{rate} % têm um erro ou aviso"
 
 #: crates/app/src/crossings_ui.rs
 msgid "{road}: no crossing · click to pick"
-msgstr ""
+msgstr "{road}: sem travessia · clique para escolher"
 
 #: crates/app/src/crossings_ui.rs
 msgid "{road}: {kind} crossing · click to pick"
-msgstr ""
+msgstr "{road}: travessia {kind} · clique para escolher"
 
 #: crates/mod-transit/src/others.rs
 msgid "{route_key} differs in some routes"
-msgstr ""
+msgstr "{route_key} é diferente em algumas rotas"
 
 #: crates/app/src/analysis_ui.rs
 msgid "{share} % of the keys"
-msgstr ""
+msgstr "{share} % das chaves"
 
 #: crates/app/src/analysis_ui.rs
 msgid "{share} don't fit"
-msgstr ""
+msgstr "{share} não se encaixam"
 
 #: crates/app/src/analysis_ui.rs
 msgid "{share} hard going"
-msgstr ""
+msgstr "{share} difíceis"
 
 #: crates/app/src/analysis_ui.rs
 msgid "{share} of the keys missing"
-msgstr ""
+msgstr "faltam {share} das chaves"
 
 #: crates/app/src/analysis_ui.rs
 msgid "{share} with problems"
-msgstr ""
+msgstr "{share} com problemas"
 
 #: crates/app/src/imagery.rs
 msgid "{source} needs a {key} key (Settings → Services)"
-msgstr ""
+msgstr "{source} precisa de uma chave {key} (Configurações → Serviços)"
 
 #: crates/app/src/photos.rs
 msgid "{source} photo"
-msgstr ""
+msgstr "foto de {source}"
 
 #: crates/app/src/main.rs
 msgid "{source} photos added. Zoom in (under {scale} m/pt) to see them"
-msgstr ""
+msgstr "{source} fotos adicionadas. Aumente o zoom (abaixo de {scale} m/ponto) para vê-las"
 
 #: crates/mod-transit/src/others.rs
 msgid "{stops} stop positions · {platforms} platforms · {other} other"
-msgstr ""
+msgstr "{stops} posições de parada · {platforms} plataformas · {other} outras"
 
 #: crates/mod-transit/src/lib.rs
 msgid "{stops} stops · {platforms} platforms · {ways} ways · {km} km"
-msgstr ""
+msgstr "{stops} paradas · {platforms} plataformas · {ways} vias · {km} km"
 
 #: crates/app/src/settings_ui.rs
 msgid "{style}: options"
-msgstr ""
+msgstr "{style}: opções"
 
 #: crates/app/src/settings_ui.rs
 msgid "{s} s"
-msgstr ""
+msgstr "{s} s"
 
 #: crates/app/src/query_ui.rs
 msgid "{total} objects ({nodes} nodes, {ways} ways, {relations} relations)"
-msgstr ""
+msgstr "{total} objetos ({nodes} nós, {ways} vias, {relations} relações)"
 
 #: crates/app/src/tips.rs
 msgid "{undo} undoes the last step; the History tab of the left panel goes back to any step of this session."
-msgstr ""
+msgstr "{undo} desfaz o último passo; a aba Histórico do painel esquerdo volta a qualquer passo desta sessão."
 
 #: crates/app/src/review.rs
 msgid "{user} (default)"
-msgstr ""
+msgstr "{user} (padrão)"
 
 #: crates/app/src/changesets_ui.rs
 msgid "{user} on {server}"
-msgstr ""
+msgstr "{user} em {server}"
 
 #: crates/app/src/main.rs
 msgid "{user} taken out of the list"
-msgstr ""
+msgstr "{user} retirado da lista"
 
 #: crates/app/src/main.rs
 msgid "{v} (beta)"
-msgstr ""
+msgstr "{v} (beta)"
 
 #: crates/mod-turns/src/junction.rs
 msgid "{v} ({who})"
-msgstr ""
+msgstr "{v} ({who})"
 
 #: crates/mod-turns/src/junction.rs
 msgid "{v}, {d}"
-msgstr ""
+msgstr "{v}, {d}"
 
 #: crates/mod-buildings/src/checks.rs
 msgid "{walls} m for {count} levels is {per} m each (usually about {LEVEL_HEIGHT} m)"
-msgstr ""
+msgstr "{walls} m para {count} níveis são {per} m cada (normalmente cerca de {LEVEL_HEIGHT} m)"
 
 #: crates/app/src/remote.rs
 msgid "{way} with {tags}"
-msgstr ""
+msgstr "{way} com {tags}"
 
 #: crates/mod-transit/src/others.rs
 msgid "{what} · wrong role"
-msgstr ""
+msgstr "{what} · função incorreta"
 
 #: crates/mod-hours/src/tools.rs
 msgid "{what}: 8 days (Monday to Sunday, then public holidays), not {0}"
-msgstr ""
+msgstr "{what}: 8 dias (segunda a domingo, depois feriados), não {0}"
 
 #: crates/mod-hours/src/tools.rs
 msgid "{what}: a span from {0} to {1} minutes"
-msgstr ""
+msgstr "{what}: um intervalo de {0} a {1} minutos"
 
 #: crates/mod-hours/src/tools.rs
 msgid "{what}: {e}"
-msgstr ""
+msgstr "{what}: {e}"
 
 #: crates/mod-transit/src/edit.rs
 msgid "{word} {r}"
-msgstr ""
+msgstr "{word} {r}"
 
 #: crates/mod-buildings/src/checks.rs
 msgid "{wrong}={v} should use the key {right}"
-msgstr ""
+msgstr "{wrong}={v} deve usar a chave {right}"
 
 #: crates/validator/src/wikidata.rs
 msgid "{w} or {rest}"
-msgstr ""
+msgstr "{w} ou {rest}"
 
 #: crates/app/src/main.rs
 msgid "“{step}” changes more than {limit} objects at once. It has been reverted pending your confirmation; if allowed, it will be reapplied and can still be undone."
-msgstr ""
+msgstr "“{step}” altera mais de {limit} objetos de uma vez. Foi desfeito enquanto aguarda sua confirmação; se permitido, será reaplicado e ainda poderá ser desfeito."
 
 #: crates/app/src/replace_ui.rs
 msgid "… and {n} more"
-msgstr ""
+msgstr "… e mais {n}"
 
 #: crates/mod-buildings/src/lib.rs
 msgid "≈ {h} m"
-msgstr ""
+msgstr "≈ {h} m"
 
 #: crates/app/src/main.rs
 msgid "⚠ AI agents can't connect: {e}"
-msgstr ""
+msgstr "⚠ Agentes de IA não podem se conectar: {e}"
 
 #: crates/app/src/main.rs
 msgid "⚠ Can't upload: {why}"
-msgstr ""
+msgstr "⚠ Não é possível enviar: {why}"
 
 #: crates/app/src/main.rs
 msgid "⚠ Give the session file's \"path\""
-msgstr ""
+msgstr "⚠ Informe o “caminho” do arquivo de sessão"
 
 #: crates/app/src/main.rs
 msgid "⚠ Macros don't upload, so review what {name} did and upload it yourself"
-msgstr ""
+msgstr "⚠ Macros não são enviadas; revise o que {name} fez e faça o envio você mesmo"
 
 #: crates/app/src/main.rs
 msgid "⚠ Mapillary needs a client token. Paste it in Settings → Services"
-msgstr ""
+msgstr "⚠ O Mapillary precisa de um token de cliente. Cole-o em Configurações → Serviços"
 
 #: crates/app/src/main.rs
 msgid "⚠ No JPEG photos in that folder"
-msgstr ""
+msgstr "⚠ Não há fotos JPEG nessa pasta"
 
 #: crates/app/src/main.rs
 msgid "⚠ None of the {n} photos has a GPS position"
-msgstr ""
+msgstr "⚠ Nenhuma das {n} fotos tem posição GPS"
 
 #: crates/app/src/main.rs
 msgid "⚠ Not a Mapache session: {e}"
-msgstr ""
+msgstr "⚠ Não é uma sessão do Mapache: {e}"
 
 #: crates/app/src/main.rs
 msgid "⚠ Save or close the layers with unsaved changes first ({names})"
-msgstr ""
+msgstr "⚠ Salve ou feche primeiro as camadas com alterações não salvas ({names})"
 
 #: crates/app/src/main.rs
 msgid "⚠ Select one object that exists on OpenStreetMap"
-msgstr ""
+msgstr "⚠ Selecione um objeto que exista no OpenStreetMap"
 
 #: crates/app/src/main.rs
 msgid "⚠ Sign in first"
-msgstr ""
+msgstr "⚠ Entre primeiro"
 
 #: crates/app/src/main.rs
 msgid "⚠ The brand index couldn't load: {e}"
-msgstr ""
+msgstr "⚠ Não foi possível carregar o índice de marcas: {e}"
 
 #: crates/app/src/main.rs
 msgid "⚠ The browser signed in as {got}, not {user}. Sign out of the site, then sign in again"
-msgstr ""
+msgstr "⚠ O navegador entrou como {got}, não como {user}. Saia do site e entre novamente"
 
 #: crates/app/src/main.rs
 msgid "⚠ The layer this was for is closed, so what came back is left out"
-msgstr ""
+msgstr "⚠ A camada para a qual isto era destinado está fechada, então o que voltou foi deixado de fora"
 
 #: crates/app/src/main.rs
 msgid "⚠ The photo has no GPS position"
 msgid_plural "⚠ None of the {n} photos has a GPS position"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "⚠ A foto não tem posição GPS"
+msgstr[1] "⚠ As fotos não têm posição GPS"
 
 #: crates/app/src/main.rs
 msgid "⚠ This build can't sign in to {server}, because it was built without an app registration there"
-msgstr ""
+msgstr "⚠ Esta compilação não pode entrar em {server}, porque foi compilada sem um registro de aplicativo nesse servidor"
 
 #: crates/app/src/main.rs
 msgid "⚠ Uploaded {n} change, then the upload stopped ({e}). The rest is still to upload."
 msgid_plural "⚠ Uploaded {n} changes, then the upload stopped ({e}). The rest is still to upload."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "⚠ {n} alteração enviada, então o envio parou ({e}). Ainda falta enviar o restante."
+msgstr[1] "⚠ {n} alterações enviadas, então o envio parou ({e}). Ainda falta enviar o restante."
 
 #: crates/app/src/main.rs
 msgid "⚠ Uploaded {n} changes, then the upload stopped ({e}). The rest is still to upload."
-msgstr ""
+msgstr "⚠ {n} alterações enviadas, então o envio parou ({e}). Ainda falta enviar o restante."
 
 #: crates/app/src/main.rs
 msgid "⚠ Wait for the download or task in progress to finish before uploading"
-msgstr ""
+msgstr "⚠ Aguarde o download ou a tarefa em andamento terminar antes de enviar"
 
 #: crates/app/src/main.rs
 msgid "⚠ Wait for the upload to finish"
-msgstr ""
+msgstr "⚠ Aguarde o envio terminar"
 
 #: crates/app/src/main.rs
 msgid "⚠ settings not saved ({e})"
-msgstr ""
+msgstr "⚠ configurações não salvas ({e})"
 
 #: crates/app/src/main.rs
 msgid "⚠ signed in, but the account could not be saved: {e}"
-msgstr ""
+msgstr "⚠ entrou, mas não foi possível salvar a conta: {e}"
 
 #: crates/editor/src/download.rs
 msgid "⚠ {0} of {1} objects aren't on {2} as in this layer ({list}), so it still can't be uploaded there"
-msgstr ""
+msgstr "⚠ {0} de {1} objetos não estão em {2} como nesta camada ({list}), então ainda não podem ser enviados para lá"
 
 #: crates/app/src/main.rs
 msgid "⚠ {name} is not a macro ({e})"
-msgstr ""
+msgstr "⚠ {name} não é uma macro ({e})"
 
 #: crates/app/src/main.rs
 msgid "⚠ {name}, action {i} ({action}): {e} — the ones before it stay done"
-msgstr ""
+msgstr "⚠ {name}, ação {i} ({action}): {e} — as anteriores continuam concluídas"
 
 #: crates/app/src/main.rs
 msgid "⚠ {name}: {e}"
-msgstr ""
+msgstr "⚠ {name}: {e}"
 
 #: crates/app/src/props.rs
 msgid "⚠ {n} branch that leads nowhere (orange, on the side)"
 msgid_plural "⚠ {n} branches that lead nowhere (orange, on the side)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "⚠ {n} ramificação que não leva a lugar nenhum (laranja, ao lado)"
+msgstr[1] "⚠ {n} ramificações que não levam a lugar nenhum (laranjas, ao lado)"
 
 #: crates/app/src/props.rs
 msgid "⚠ {n} gap between ways (red cut)"
 msgid_plural "⚠ {n} gaps between ways (red cuts)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "⚠ {n} intervalo entre vias (corte vermelho)"
+msgstr[1] "⚠ {n} intervalos entre vias (cortes vermelhos)"
 
 #: crates/app/src/props.rs
 msgid "⚠ {n} gaps between ways (red cuts)"
-msgstr ""
+msgstr "⚠ {n} intervalos entre vias (cortes vermelhos)"
 
 #: crates/app/src/props.rs
 msgid "⚠ {n} way doesn't close into a ring"
 msgid_plural "⚠ {n} ways don't close into rings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "⚠ {n} via não fecha em um anel"
+msgstr[1] "⚠ {n} vias não fecham em anéis"
 
 #: crates/app/src/props.rs
 msgid "⚠ {n} way starts in the middle of another (orange dot)"
 msgid_plural "⚠ {n} ways start in the middle of others (orange dots)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "⚠ {n} via começa no meio de outra (ponto laranja)"
+msgstr[1] "⚠ {n} vias começam no meio de outra (pontos laranja)"
 
 #: crates/app/src/props.rs
 msgid "⚠ {n} way to split where the route goes on along it (orange cut)"
 msgid_plural "⚠ {n} ways to split where the route goes on along them (orange cuts)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "⚠ {n} via para dividir onde a rota continua por ela (corte laranja)"
+msgstr[1] "⚠ {n} vias para dividir onde a rota continua por elas (cortes laranjas)"
 
 #: crates/app/src/props.rs
 msgid "⚠ {n} ways don't close into rings"
-msgstr ""
+msgstr "⚠ {n} vias não fecham em anéis"
